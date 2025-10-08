@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Ayush Singh  
+# 👋 Hi, I'm Manas Singh  
 
 🚀 **Final Year CSE-DS Student at ABES Engineering College**  
 💻 **MERN Stack Developer | Data Science & Machine Learning Enthusiast**
