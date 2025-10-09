@@ -32,15 +32,15 @@
 
 ### 📈 GitHub Stats  
 
-![Ayush's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AyushSingh&show_icons=true&theme=tokyonight)  
+![Manas's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AyushSingh&show_icons=true&theme=tokyonight)  
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AyushSingh&layout=compact&theme=tokyonight)
 
 ---
 
 ### 📫 Connect with Me  
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](your-linkedin-url)  
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manas-singh-5749892b1/)  
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manojsinghh196999@gmail.com)  
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](your-portfolio-link)
 
 ---
