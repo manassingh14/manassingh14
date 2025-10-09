@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Manas Singh  
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00C3FF&center=true&vCenter=true&width=800&lines=Final+Year+CSE-DS+Student+at+ABES+Engineering+College;MERN+Stack+Developer+%7C+Machine+Learning+Enthusiast;Passionate+About+AI+%26+Full+Stack+Innovation)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00C3FF&center=true&vCenter=true&width=800&lines=MERN+Stack+Developer;Machine+Learning+Enthusiast;Passionate+About+AI+%26+Full+Stack+Innovation)](https://git.io/typing-svg)
 
 ---
 
