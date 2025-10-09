@@ -1,4 +1,7 @@
-# 👋 Hi, I'm Manas Singh  
+<!-- Typing Animation Header -->
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00C3FF&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Manas+Singh!+👋;Final+Year+CSE-DS+Student+at+ABES+Engineering+College;MERN+Stack+Developer+%7C+Machine+Learning+Enthusiast;Passionate+About+AI+%26+Full+Stack+Innovation)](https://git.io/typing-svg)
+
+---
 
 🚀 **Final Year CSE-DS Student at ABES Engineering College**  
 💻 **MERN Stack Developer | Data Science & Machine Learning Enthusiast**
@@ -32,8 +35,10 @@
 
 ### 📈 GitHub Stats  
 
-![Manas's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AyushSingh&show_icons=true&theme=tokyonight)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AyushSingh&layout=compact&theme=tokyonight)
+![Manas's GitHub Stats](https://github-readme-stats.vercel.app/api?username=manassingh14&show_icons=true&theme=tokyonight)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=manassingh14&layout=compact&theme=tokyonight)  
+
+![Profile Views](https://komarev.com/ghpvc/?username=manassingh14&color=blueviolet&style=flat-square)
 
 ---
 
@@ -41,7 +46,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manas-singh-5749892b1/)  
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manojsinghh196999@gmail.com)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](your-portfolio-link)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/manassingh14)
 
 ---
 
@@ -49,4 +54,5 @@
 > “Combining logic with creativity — that’s where real innovation happens!”
 
 ---
+
 ⭐️ *Feel free to explore my repositories and drop a ⭐ if you find something interesting!*
